@@ -1,0 +1,11 @@
+﻿global using FactoryMethod.Enums;
+global using FactoryMethod.Factory;
+global using FactoryMethod.Interfaces;
+global using FactoryMethod.Models;
+global using FactoryMethod.Options;
+global using FactoryMethod.Payments;
+global using FactoryMethod.Services;
+global using FactoryMethod.Integrations.Stripe;
+global using FactoryMethod.Integrations.GCash;
+global using System.ComponentModel.DataAnnotations;
+global using Shared;
