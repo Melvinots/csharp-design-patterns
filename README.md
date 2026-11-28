@@ -1,210 +1,157 @@
-\# C# Design Patterns
+# C# Design Patterns
 
+![.NET](https://img.shields.io/badge/.NET-[version]-512BD4?logo=dotnet)
+![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
+![Progress](https://img.shields.io/badge/patterns-0%2F23-blue)
 
+A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
 
-A practical learning repository exploring the \*\*23 Gang of Four (GoF) design patterns\*\* using C# and .NET.
+Each pattern includes a plain-language explanation, a real-world scenario, a runnable implementation, and guidance on when (and when not) to use it.
 
+## Table of Contents
 
+- [Goals](#goals)
+- [Progress](#progress)
+- [Patterns](#patterns)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [How Each Pattern Is Documented](#how-each-pattern-is-documented)
+- [References](#references)
 
-Each pattern includes a simple explanation, a real-world scenario, an implementation, and notes about when to use it.
+## Goals
 
+- Understand the **intent** behind each design pattern, not just its structure.
+- Learn when and why a pattern is useful.
+- Implement patterns using idiomatic C# and modern .NET features.
+- Compare related patterns and understand their differences (e.g., Strategy vs. State, Decorator vs. Proxy).
+- Avoid overengineering by recognizing when a pattern is unnecessary.
 
+## Progress
 
-\## Goals
-
-
-
-\- Understand the intent behind each design pattern.
-
-\- Learn when and why a pattern is useful.
-
-\- Implement patterns using C# and modern .NET practices.
-
-\- Compare patterns and understand their differences.
-
-\- Avoid overengineering by recognizing when a pattern is unnecessary.
-
-
-
-\## Patterns
-
-
-
-\### Creational
-
-
-
-| Pattern | Status |
-
+| Status | Meaning |
 |---|---|
+| ⬜ | Not started |
+| 🔄 | In progress |
+| ✅ | Complete |
 
-| Factory Method | 🔄 In Progress |
+**Completed:** 0 / 23
 
-| Abstract Factory | ⬜ Not Started |
+## Patterns
 
-| Builder | ⬜ Not Started |
+### Creational
 
-| Prototype | ⬜ Not Started |
+Patterns for flexible and reusable object creation.
 
-| Singleton | ⬜ Not Started |
+| Pattern | Summary | Status |
+|---|---|---|
+| Factory Method | Let subclasses decide which object to instantiate | 🔄 |
+| Abstract Factory | Create families of related objects without specifying concrete classes | ⬜ |
+| Builder | Construct complex objects step by step | ⬜ |
+| Prototype | Create new objects by cloning existing ones | ⬜ |
+| Singleton | Ensure a class has only one instance with global access | ⬜ |
 
+### Structural
 
+Patterns for composing classes and objects into larger structures.
 
-\### Structural
+| Pattern | Summary | Status |
+|---|---|---|
+| Adapter | Make incompatible interfaces work together | ⬜ |
+| Bridge | Separate abstraction from implementation so both can vary | ⬜ |
+| Composite | Treat individual objects and groups uniformly in a tree | ⬜ |
+| Decorator | Add behavior to objects dynamically by wrapping them | ⬜ |
+| Facade | Provide a simple interface to a complex subsystem | ⬜ |
+| Flyweight | Share common state to support large numbers of objects efficiently | ⬜ |
+| Proxy | Control access to an object through a placeholder | ⬜ |
 
+### Behavioral
 
+Patterns for communication and responsibility between objects.
 
-| Pattern | Status |
+| Pattern | Summary | Status |
+|---|---|---|
+| Chain of Responsibility | Pass a request along a chain of handlers | ⬜ |
+| Command | Encapsulate a request as an object | ⬜ |
+| Interpreter | Define a grammar and interpret sentences in it | ⬜ |
+| Iterator | Traverse a collection without exposing its internals | ⬜ |
+| Mediator | Centralize complex communication between objects | ⬜ |
+| Memento | Capture and restore an object's state | ⬜ |
+| Observer | Notify dependents automatically when state changes | ⬜ |
+| State | Change an object's behavior when its state changes | ⬜ |
+| Strategy | Swap interchangeable algorithms at runtime | ⬜ |
+| Template Method | Define an algorithm's skeleton and let subclasses fill in steps | ⬜ |
+| Visitor | Add operations to object structures without modifying them | ⬜ |
 
-|---|---|
+## Getting Started
 
-| Adapter | ⬜ Not Started |
+### Prerequisites
 
-| Bridge | ⬜ Not Started |
+- [.NET SDK [version]](https://dotnet.microsoft.com/download) or later
+- An editor such as Visual Studio, VS Code (with the C# Dev Kit), or JetBrains Rider
 
-| Composite | ⬜ Not Started |
+### Clone and run
 
-| Decorator | ⬜ Not Started |
-
-| Facade | ⬜ Not Started |
-
-| Flyweight | ⬜ Not Started |
-
-| Proxy | ⬜ Not Started |
-
-
-
-\### Behavioral
-
-
-
-| Pattern | Status |
-
-|---|---|
-
-| Chain of Responsibility | ⬜ Not Started |
-
-| Command | ⬜ Not Started |
-
-| Interpreter | ⬜ Not Started |
-
-| Iterator | ⬜ Not Started |
-
-| Mediator | ⬜ Not Started |
-
-| Memento | ⬜ Not Started |
-
-| Observer | ⬜ Not Started |
-
-| State | ⬜ Not Started |
-
-| Strategy | ⬜ Not Started |
-
-| Template Method | ⬜ Not Started |
-
-| Visitor | ⬜ Not Started |
-
-
-
-\## Project Structure
-
-
-
-Each pattern is implemented as an independent console application.
-
-
-
-```text
-
-Creational/
-
-Structural/
-
-Behavioral/
-
+```bash
+git clone https://github.com/Melvinots/CSharp-Design-Patterns.git
+cd CSharp-Design-Patterns
 ```
-
-
-
-\## How to Run
-
-
 
 Run a specific pattern from the repository root:
 
-
-
 ```bash
-
 dotnet run --project Creational/FactoryMethod
-
 ```
-
-
 
 Or open the solution in Visual Studio:
 
-
-
 ```text
-
 CSharp-Design-Patterns.sln
-
 ```
 
+## Project Structure
 
+Each pattern is an independent console application with its own README.
 
-\## Learning Approach
+```text
+CSharp-Design-Patterns/
+├── Creational/
+│   └── FactoryMethod/
+│       ├── Program.cs
+│       ├── FactoryMethod.csproj
+│       └── README.md
+├── Structural/
+├── Behavioral/
+└── CSharp-Design-Patterns.sln
+```
 
+## How Each Pattern Is Documented
 
+Every pattern's README follows the same structure:
 
-For every pattern, I aim to document:
+1. **Intent**: what the pattern is for, in one or two sentences
+2. **Problem**: the design issue it solves
+3. **Real-world scenario**: a relatable example
+4. **Implementation**: the C# code
+5. **How it works**: a walkthrough of the participants and flow
+6. **When to use it**: situations where it fits well
+7. **Pros and cons**: advantages and trade-offs
+8. **Alternatives**: related patterns or simpler approaches
+9. **Key takeaways**: the points worth remembering
 
+## Technologies
 
+C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Injection
 
-1\. Intent
+## References
 
-2\. Problem it solves
+- *Design Patterns: Elements of Reusable Object-Oriented Software*, Gamma, Helm, Johnson, Vlissides
+- [Refactoring.Guru: Design Patterns](https://refactoring.guru/design-patterns)
+- [Microsoft Learn: .NET documentation](https://learn.microsoft.com/dotnet/)
 
-3\. Real-world scenario
+## License
 
-4\. Implementation
+This project is licensed under the [MIT License](LICENSE).
 
-5\. How the implementation works
+---
 
-6\. When to use it
-
-7\. Advantages and disadvantages
-
-8\. Alternatives
-
-9\. Key takeaways
-
-
-
-\## Technologies
-
-
-
-\- C#
-
-\- .NET
-
-\- Object-Oriented Programming
-
-\- SOLID Principles
-
-\- Design Patterns
-
-\- Dependency Injection
-
-
-
-\---
-
-
-
-\*Learning, implementing, and documenting one design pattern at a time.\*
-
-
-
+*Learning, implementing, and documenting one design pattern at a time.*
