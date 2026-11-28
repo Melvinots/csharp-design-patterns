@@ -1,8 +1,8 @@
 # C# Design Patterns
 
-![.NET](https://img.shields.io/badge/.NET-[version]-512BD4?logo=dotnet)
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-0%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-1%2F23-blue)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
 
@@ -34,7 +34,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 0 / 23
+**Completed:** 1 / 23
 
 ## Patterns
 
@@ -44,7 +44,7 @@ Patterns for flexible and reusable object creation.
 
 | Pattern | Summary | Status |
 |---|---|---|
-| Factory Method | Let subclasses decide which object to instantiate | 🔄 |
+| [Factory Method](Creational/FactoryMethod/README.md) | Let subclasses decide which object to instantiate | ✅ |
 | Abstract Factory | Create families of related objects without specifying concrete classes | ⬜ |
 | Builder | Construct complex objects step by step | ⬜ |
 | Prototype | Create new objects by cloning existing ones | ⬜ |
@@ -86,7 +86,7 @@ Patterns for communication and responsibility between objects.
 
 ### Prerequisites
 
-- [.NET SDK [version]](https://dotnet.microsoft.com/download) or later
+- [.NET SDK 10.0](https://dotnet.microsoft.com/download) or later
 - An editor such as Visual Studio, VS Code (with the C# Dev Kit), or JetBrains Rider
 
 ### Clone and run
@@ -99,7 +99,13 @@ cd CSharp-Design-Patterns
 Run a specific pattern from the repository root:
 
 ```bash
-dotnet run --project Creational/FactoryMethod
+dotnet run --project Creational/FactoryMethod/FactoryMethod
+```
+
+Run its tests:
+
+```bash
+dotnet test Creational/FactoryMethod/FactoryMethod.Tests
 ```
 
 Or open the solution in Visual Studio:
@@ -110,17 +116,18 @@ CSharp-Design-Patterns.sln
 
 ## Project Structure
 
-Each pattern is an independent console application with its own README.
+Each pattern is an independent console application with its own README. Patterns that have unit tests also include a test project. Code shared by all patterns, such as the demo console helpers, lives in `Shared/`.
 
 ```text
 CSharp-Design-Patterns/
 ├── Creational/
 │   └── FactoryMethod/
-│       ├── Program.cs
-│       ├── FactoryMethod.csproj
+│       ├── FactoryMethod/          # console app
+│       ├── FactoryMethod.Tests/    # xUnit + Moq tests
 │       └── README.md
 ├── Structural/
 ├── Behavioral/
+├── Shared/                         # shared console helpers
 └── CSharp-Design-Patterns.sln
 ```
 
@@ -140,7 +147,7 @@ Every pattern's README follows the same structure:
 
 ## Technologies
 
-C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Injection
+C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Injection · xUnit · Moq
 
 ## References
 
