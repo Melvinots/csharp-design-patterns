@@ -2,7 +2,7 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-1%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-2%2F23-blue)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
 
@@ -34,7 +34,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 1 / 23
+**Completed:** 2 / 23
 
 ## Patterns
 
@@ -46,9 +46,9 @@ Patterns for flexible and reusable object creation.
 |---|---|---|
 | [Factory Method](Creational/FactoryMethod/README.md) | Let subclasses decide which object to instantiate | ✅ |
 | Abstract Factory | Create families of related objects without specifying concrete classes | ⬜ |
-| Builder | Construct complex objects step by step | ⬜ |
+| [Builder](Creational/Builder/README.md) | Construct complex objects step by step | ✅ |
 | Prototype | Create new objects by cloning existing ones | ⬜ |
-| Singleton | Ensure a class has only one instance with global access | ⬜ |
+| Singleton | Ensure a class has only one instance with global access | 🔄 |
 
 ### Structural
 
@@ -121,9 +121,13 @@ Each pattern is an independent console application with its own README. Patterns
 ```text
 CSharp-Design-Patterns/
 ├── Creational/
-│   └── FactoryMethod/
-│       ├── FactoryMethod/          # console app
-│       ├── FactoryMethod.Tests/    # xUnit + Moq tests
+│   ├── FactoryMethod/
+│   │   ├── FactoryMethod/          # console app
+│   │   ├── FactoryMethod.Tests/    # xUnit + Moq tests
+│   │   └── README.md
+│   └── Builder/
+│       ├── Builder/                # console app
+│       ├── Builder.Tests/          # xUnit tests
 │       └── README.md
 ├── Structural/
 ├── Behavioral/

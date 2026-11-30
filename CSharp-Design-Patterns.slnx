@@ -14,7 +14,8 @@
   </Folder>
   <Folder Name="/Creational/">
     <Project Path="Creational/AbstractFactory/AbstractFactory.csproj" />
-    <Project Path="Creational/Builder/Builder.csproj" />
+    <Project Path="Creational/Builder/Builder/Builder.csproj" />
+    <Project Path="Creational/Builder/Builder.Tests/Builder.Tests.csproj" />
     <Project Path="Creational/FactoryMethod/FactoryMethod/FactoryMethod.csproj" />
     <Project Path="Creational/FactoryMethod/FactoryMethod.Tests/FactoryMethod.Tests.csproj" />
     <Project Path="Creational/Prototype/Prototype.csproj" />
