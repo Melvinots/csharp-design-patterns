@@ -2,7 +2,7 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-2%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-3%2F23-blue)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
 
@@ -34,7 +34,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 2 / 23
+**Completed:** 3 / 23
 
 ## Patterns
 
@@ -48,7 +48,7 @@ Patterns for flexible and reusable object creation.
 | Abstract Factory | Create families of related objects without specifying concrete classes | ⬜ |
 | [Builder](Creational/Builder/README.md) | Construct complex objects step by step | ✅ |
 | Prototype | Create new objects by cloning existing ones | ⬜ |
-| Singleton | Ensure a class has only one instance with global access | 🔄 |
+| [Singleton](Creational/Singleton/README.md) | Ensure a class has only one instance and provide a shared access point | ✅ |
 
 ### Structural
 
@@ -56,7 +56,7 @@ Patterns for composing classes and objects into larger structures.
 
 | Pattern | Summary | Status |
 |---|---|---|
-| Adapter | Make incompatible interfaces work together | ⬜ |
+| Adapter | Make incompatible interfaces work together | 🔄 |
 | Bridge | Separate abstraction from implementation so both can vary | ⬜ |
 | Composite | Treat individual objects and groups uniformly in a tree | ⬜ |
 | Decorator | Add behavior to objects dynamically by wrapping them | ⬜ |
@@ -125,9 +125,13 @@ CSharp-Design-Patterns/
 │   │   ├── FactoryMethod/          # console app
 │   │   ├── FactoryMethod.Tests/    # xUnit + Moq tests
 │   │   └── README.md
-│   └── Builder/
-│       ├── Builder/                # console app
-│       ├── Builder.Tests/          # xUnit tests
+│   ├── Builder/
+│   │   ├── Builder/                # console app
+│   │   ├── Builder.Tests/          # xUnit tests
+│   │   └── README.md
+│   └── Singleton/
+│       ├── Singleton/              # console app
+│       ├── Singleton.Tests/        # xUnit tests
 │       └── README.md
 ├── Structural/
 ├── Behavioral/
@@ -151,7 +155,7 @@ Every pattern's README follows the same structure:
 
 ## Technologies
 
-C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Injection · xUnit · Moq
+C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Injection · xUnit · Moq · Entity Framework Core · SQLite
 
 ## References
 
