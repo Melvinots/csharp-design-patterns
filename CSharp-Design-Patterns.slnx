@@ -14,16 +14,17 @@
   </Folder>
   <Folder Name="/Creational/">
     <Project Path="Creational/AbstractFactory/AbstractFactory.csproj" />
-    <Project Path="Creational/Builder/Builder/Builder.csproj" />
     <Project Path="Creational/Builder/Builder.Tests/Builder.Tests.csproj" />
-    <Project Path="Creational/FactoryMethod/FactoryMethod/FactoryMethod.csproj" />
+    <Project Path="Creational/Builder/Builder/Builder.csproj" />
     <Project Path="Creational/FactoryMethod/FactoryMethod.Tests/FactoryMethod.Tests.csproj" />
+    <Project Path="Creational/FactoryMethod/FactoryMethod/FactoryMethod.csproj" />
     <Project Path="Creational/Prototype/Prototype.csproj" />
-    <Project Path="Creational/Singleton/Singleton/Singleton.csproj" />
     <Project Path="Creational/Singleton/Singleton.Tests/Singleton.Tests.csproj" />
+    <Project Path="Creational/Singleton/Singleton/Singleton.csproj" />
   </Folder>
   <Folder Name="/Structural/">
-    <Project Path="Structural/Adapter/Adapter.csproj" />
+    <Project Path="Structural/Adapter/Adapter.Tests/Adapter.Tests.csproj" />
+    <Project Path="Structural/Adapter/Adapter/Adapter.csproj" />
     <Project Path="Structural/Bridge/Bridge.csproj" />
     <Project Path="Structural/Composite/Composite.csproj" />
     <Project Path="Structural/Decorator/Decorator.csproj" />
