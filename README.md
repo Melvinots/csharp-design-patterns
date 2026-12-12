@@ -3,6 +3,7 @@
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
 ![Progress](https://img.shields.io/badge/patterns-5%2F23-blue)
+![.NET Tests](https://github.com/Melvinots/csharp-design-patterns/actions/workflows/dotnet-tests.yml/badge.svg)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
 
