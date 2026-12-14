@@ -2,7 +2,7 @@
 using Builder.Models;
 using Shared;
 
-DemoConsole.Title("Builder Pattern: Checkout Demo");
+DemoConsole.Title("Builder Pattern: Email Message Construction Demo");
 
 DemoConsole.Section($"Building email...");
 var message = new EmailMessageBuilder()

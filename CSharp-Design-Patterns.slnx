@@ -29,7 +29,8 @@
     <Project Path="Structural/Composite/Composite.csproj" />
     <Project Path="Structural/Decorator/Decorator/Decorator.csproj" />
     <Project Path="Structural/Decorator/Decorator.Tests/Decorator.Tests.csproj" />
-    <Project Path="Structural/Facade/Facade.csproj" />
+    <Project Path="Structural/Facade/Facade/Facade.csproj" />
+    <Project Path="Structural/Facade/Facade.Tests/Facade.Tests.csproj" />
     <Project Path="Structural/Flyweight/Flyweight.csproj" />
     <Project Path="Structural/Proxy/Proxy.csproj" />
   </Folder>

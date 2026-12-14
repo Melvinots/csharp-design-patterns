@@ -52,7 +52,7 @@ await host.StartAsync();
 
 var checkoutService = host.Services.GetRequiredService<CheckoutService>();
 
-DemoConsole.Title("Factory Method Pattern: Checkout Demo");
+DemoConsole.Title("Factory Method Pattern: Payment Processing Demo");
 
 var rows = new List<string[]>();
 

@@ -44,7 +44,7 @@ builder.Services.AddTransient<INotifier>(sp =>
 
 using var host = builder.Build();
 
-DemoConsole.Title("Decorator Pattern: Checkout Demo");
+DemoConsole.Title("Decorator Pattern: Notification Enhancement Demo");
 
 var notifier = host.Services.GetRequiredService<INotifier>();
 

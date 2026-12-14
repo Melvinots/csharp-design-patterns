@@ -25,7 +25,7 @@ await using var provider = services.BuildServiceProvider(new ServiceProviderOpti
 });
 
 
-DemoConsole.Title("Adapter Pattern: Checkout Demo");
+DemoConsole.Title("Adapter Pattern: Shipping Rate Integration Demo");
 DemoConsole.Section($"Calculating shipping rates...");
 
 var checkout = provider.GetRequiredService<CheckoutService>();
