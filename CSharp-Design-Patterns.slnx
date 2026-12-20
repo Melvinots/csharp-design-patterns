@@ -26,7 +26,8 @@
     <Project Path="Structural/Adapter/Adapter.Tests/Adapter.Tests.csproj" />
     <Project Path="Structural/Adapter/Adapter/Adapter.csproj" />
     <Project Path="Structural/Bridge/Bridge.csproj" />
-    <Project Path="Structural/Composite/Composite.csproj" />
+    <Project Path="Structural/Composite/Composite/Composite.csproj" />
+    <Project Path="Structural/Composite/Composite.Tests/Composite.Tests.csproj" />
     <Project Path="Structural/Decorator/Decorator/Decorator.csproj" />
     <Project Path="Structural/Decorator/Decorator.Tests/Decorator.Tests.csproj" />
     <Project Path="Structural/Facade/Facade/Facade.csproj" />
