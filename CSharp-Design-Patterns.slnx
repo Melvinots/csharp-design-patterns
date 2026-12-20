@@ -32,7 +32,8 @@
     <Project Path="Structural/Facade/Facade/Facade.csproj" />
     <Project Path="Structural/Facade/Facade.Tests/Facade.Tests.csproj" />
     <Project Path="Structural/Flyweight/Flyweight.csproj" />
-    <Project Path="Structural/Proxy/Proxy.csproj" />
+    <Project Path="Structural/Proxy/Proxy/Proxy.csproj" />
+    <Project Path="Structural/Proxy/Proxy.Tests/Proxy.Tests.csproj" />
   </Folder>
   <Project Path="Shared/Shared.csproj" />
 </Solution>
