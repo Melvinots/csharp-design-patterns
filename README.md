@@ -2,7 +2,7 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-8%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-9%2F23-blue)
 ![.NET Tests](https://github.com/Melvinots/csharp-design-patterns/actions/workflows/dotnet-tests.yml/badge.svg)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
@@ -35,7 +35,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 8 / 23
+**Completed:** 9 / 23
 
 ## Patterns
 
@@ -58,11 +58,11 @@ Patterns for composing classes and objects into larger structures.
 | Pattern | Summary | Status |
 |---|---|---|
 | [Adapter](Structural/Adapter/README.md) | Make incompatible interfaces work together | ✅ |
-| Bridge | Separate abstraction from implementation so both can vary | 🔄 |
+| [Bridge](Structural/Bridge/README.md) | Separate abstraction from implementation so both can vary | ✅ |
 | [Composite](Structural/Composite/README.md) | Treat individual objects and groups uniformly in a tree | ✅ |
 | [Decorator](Structural/Decorator/README.md) | Add behavior to objects dynamically by wrapping them | ✅ |
 | [Facade](Structural/Facade/README.md) | Provide a simple interface to a complex subsystem | ✅ |
-| Flyweight | Share common state to support large numbers of objects efficiently | ⬜ |
+| Flyweight | Share common state to support large numbers of objects efficiently | 🔄 |
 | [Proxy](Structural/Proxy/README.md) | Control access to an object through a placeholder | ✅ |
 
 ### Behavioral
@@ -148,12 +148,16 @@ CSharp-Design-Patterns/
 │   │   ├── Facade.Tests/           # xUnit tests
 │   │   └── README.md
 │   ├── Proxy/
-│   │   ├── Proxy/                 # console app
-│   │   ├── Proxy.Tests/           # xUnit tests
+│   │   ├── Proxy/                  # console app
+│   │   ├── Proxy.Tests/            # xUnit tests
 │   │   └── README.md
-│   └── Composite/
-│       ├── Composite/                 # console app
-│       ├── Composite.Tests/           # xUnit tests
+│   ├── Composite/
+│   │   ├── Composite/              # console app
+│   │   ├── Composite.Tests/        # xUnit tests
+│   │   └── README.md
+│   └── Bridge/
+│       ├── Bridge/                 # console app
+│       ├── Bridge.Tests/           # xUnit tests
 │       └── README.md
 ├── Behavioral/
 ├── Shared/                         # shared console helpers
