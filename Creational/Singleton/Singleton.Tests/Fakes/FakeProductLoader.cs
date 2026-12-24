@@ -1,5 +1,4 @@
-using Singleton.Features.ProductCatalog.Interfaces;
-using Singleton.Models;
+using Singleton.Catalog;
 
 namespace Singleton.Tests.Fakes
 {

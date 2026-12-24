@@ -140,7 +140,7 @@ CSharp-Design-Patterns/
 │   │   └── README.md
 │   └── Singleton/
 │       ├── Singleton/              # console app
-│       ├── Singleton.Tests/        # xUnit + Moq tests
+│       ├── Singleton.Tests/        # xUnit tests
 │       └── README.md
 ├── Structural/
 │   ├── Adapter/
@@ -236,7 +236,7 @@ Every pattern's README follows the same structure:
 
 ## Technologies
 
-C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Injection · xUnit · Moq · Entity Framework Core · SQLite
+C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Injection · xUnit · Moq
 
 ## References
 

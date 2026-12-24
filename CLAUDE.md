@@ -17,7 +17,6 @@ dotnet run --project Structural/Bridge/Bridge                 # run a demo
 ```
 
 - Most demos end with `DemoConsole.WaitForExit()`, which blocks on Enter. Redirect stdin when running them non-interactively.
-- **Singleton** is a hosted service that runs until Ctrl+C, and uses EF Core migrations with SQLite. It finds `appsettings.json` and `productcatalog.db` through the working directory, which `RunWorkingDirectory` in its `.csproj` sets for `dotnet run`; starting the built executable from another folder fails. The database is git-ignored and is created, migrated and seeded on the first run.
 - **FactoryMethod** validates its Stripe/GCash options at startup. The committed `appsettings.json` holds empty values only; real ones come from user secrets or environment variables (e.g. `StripeClient__ApiKey`).
 
 CI (`.github/workflows/dotnet-tests.yml`) does not use the solution: it finds every `*.csproj` to restore and every `*.Tests.csproj` to test, in Release on Ubuntu. A test project must therefore follow the `.Tests` naming.
@@ -54,5 +53,5 @@ Commit message format: `feat: add <Pattern> pattern with <scenario> example, tes
 
 ## Test conventions
 
-- Structural patterns use hand-written fakes in a `Fakes/` folder. Moq is used only in the FactoryMethod and Singleton tests.
+- Structural patterns use hand-written fakes in a `Fakes/` folder. Moq is used only in the FactoryMethod tests.
 - Code that formats or parses numbers is also tested under a comma-decimal culture through a `CultureScope` helper (see the Adapter and Bridge tests).

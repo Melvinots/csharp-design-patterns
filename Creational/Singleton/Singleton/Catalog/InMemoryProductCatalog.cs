@@ -1,8 +1,6 @@
 using System.Collections.Frozen;
-using Singleton.Features.ProductCatalog.Interfaces;
-using Singleton.Models;
 
-namespace Singleton.Features.ProductCatalog.Services
+namespace Singleton.Catalog
 {
     /// <summary>
     /// Registered as a singleton. Thread safety comes from three rules:

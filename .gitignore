@@ -24,9 +24,6 @@ packages
 secrets.json
 appsettings.Development.json
 
-# Local databases (created by the Singleton demo, including SQLite -shm/-wal files)
-productcatalog.db*
-
 # OS files
 .DS_Store
 Thumbs.db

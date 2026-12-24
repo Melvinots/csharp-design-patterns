@@ -1,11 +1,16 @@
-using Singleton.Features.ProductCatalog.Services;
-using Singleton.Models;
+using Singleton.Catalog;
 using Singleton.Tests.Fakes;
 
 namespace Singleton.Tests
 {
     public class InMemoryProductCatalogTests
     {
+        [Fact]
+        public void Catalog_NeedsALoader()
+        {
+            Assert.Throws<ArgumentNullException>("loader", () => new InMemoryProductCatalog(null!));
+        }
+
         [Fact]
         public async Task GetById_AfterRefresh_ReturnsProduct()
         {

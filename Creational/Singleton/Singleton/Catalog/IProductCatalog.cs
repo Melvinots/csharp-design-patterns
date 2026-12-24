@@ -1,6 +1,4 @@
-using Singleton.Models;
-
-namespace Singleton.Features.ProductCatalog.Interfaces
+namespace Singleton.Catalog
 {
     /// <summary>
     /// A shared, read-mostly, in-memory view of the product catalog.

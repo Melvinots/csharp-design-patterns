@@ -1,6 +1,4 @@
-using Singleton.Models;
-
-namespace Singleton.Features.ProductCatalog.Interfaces
+namespace Singleton.Catalog
 {
     public interface IProductLoader
     {
