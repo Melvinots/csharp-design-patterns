@@ -141,8 +141,8 @@ export StripeClient__ApiKey="<key>"
 ### Running
 
 ```bash
-dotnet run --project FactoryMethod
-dotnet test
+dotnet run --project Creational/FactoryMethod/FactoryMethod
+dotnet test Creational/FactoryMethod/FactoryMethod.Tests
 ```
 
 ## 5. How It Works

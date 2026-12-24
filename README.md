@@ -112,7 +112,7 @@ dotnet test Creational/FactoryMethod/FactoryMethod.Tests
 Or open the solution in Visual Studio:
 
 ```text
-CSharp-Design-Patterns.sln
+CSharp-Design-Patterns.slnx
 ```
 
 ## Project Structure
@@ -161,7 +161,7 @@ CSharp-Design-Patterns/
 │       └── README.md
 ├── Behavioral/
 ├── Shared/                         # shared console helpers
-└── CSharp-Design-Patterns.sln
+└── CSharp-Design-Patterns.slnx
 ```
 
 ## How Each Pattern Is Documented
@@ -190,7 +190,7 @@ C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Inje
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](https://opensource.org/license/mit).
 
 ---
 
