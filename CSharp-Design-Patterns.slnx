@@ -4,7 +4,8 @@
     <Project Path="Behavioral/ChainOfResponsibility/ChainOfResponsibility.Tests/ChainOfResponsibility.Tests.csproj" />
     <Project Path="Behavioral/Command/Command/Command.csproj" />
     <Project Path="Behavioral/Command/Command.Tests/Command.Tests.csproj" />
-    <Project Path="Behavioral/Interpreter/Interpreter.csproj" />
+    <Project Path="Behavioral/Interpreter/Interpreter/Interpreter.csproj" />
+    <Project Path="Behavioral/Interpreter/Interpreter.Tests/Interpreter.Tests.csproj" />
     <Project Path="Behavioral/Iterator/Iterator/Iterator.csproj" />
     <Project Path="Behavioral/Iterator/Iterator.Tests/Iterator.Tests.csproj" />
     <Project Path="Behavioral/Mediator/Mediator/Mediator.csproj" />
