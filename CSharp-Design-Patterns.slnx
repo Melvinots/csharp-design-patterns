@@ -1,7 +1,8 @@
 <Solution>
   <Folder Name="/Behavioral/">
     <Project Path="Behavioral/ChainOfResponsibility/ChainOfResponsibility.csproj" />
-    <Project Path="Behavioral/Command/Command.csproj" />
+    <Project Path="Behavioral/Command/Command/Command.csproj" />
+    <Project Path="Behavioral/Command/Command.Tests/Command.Tests.csproj" />
     <Project Path="Behavioral/Interpreter/Interpreter.csproj" />
     <Project Path="Behavioral/Iterator/Iterator.csproj" />
     <Project Path="Behavioral/Mediator/Mediator.csproj" />
