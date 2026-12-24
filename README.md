@@ -2,7 +2,7 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-19%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-20%2F23-blue)
 ![.NET Tests](https://github.com/Melvinots/csharp-design-patterns/actions/workflows/dotnet-tests.yml/badge.svg)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
@@ -35,7 +35,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 19 / 23
+**Completed:** 20 / 23
 
 ## Patterns
 
@@ -75,7 +75,7 @@ Patterns for communication and responsibility between objects.
 | [Command](Behavioral/Command/README.md) | Encapsulate a request as an object | ✅ |
 | Interpreter | Define a grammar and interpret sentences in it | ⬜ |
 | Iterator | Traverse a collection without exposing its internals | ⬜ |
-| Mediator | Centralize complex communication between objects | ⬜ |
+| [Mediator](Behavioral/Mediator/README.md) | Centralize complex communication between objects | ✅ |
 | [Memento](Behavioral/Memento/README.md) | Capture and restore an object's state | ✅ |
 | [Observer](Behavioral/Observer/README.md) | Notify dependents automatically when state changes | ✅ |
 | [State](Behavioral/State/README.md) | Change an object's behavior when its state changes | ✅ |
@@ -179,6 +179,10 @@ CSharp-Design-Patterns/
 │   ├── Command/
 │   │   ├── Command/                # console app
 │   │   ├── Command.Tests/          # xUnit tests
+│   │   └── README.md
+│   ├── Mediator/
+│   │   ├── Mediator/               # console app
+│   │   ├── Mediator.Tests/         # xUnit tests
 │   │   └── README.md
 │   ├── Memento/
 │   │   ├── Memento/                # console app
