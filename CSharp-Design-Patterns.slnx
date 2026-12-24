@@ -6,7 +6,8 @@
     <Project Path="Behavioral/Iterator/Iterator.csproj" />
     <Project Path="Behavioral/Mediator/Mediator.csproj" />
     <Project Path="Behavioral/Memento/Memento.csproj" />
-    <Project Path="Behavioral/Observer/Observer.csproj" />
+    <Project Path="Behavioral/Observer/Observer/Observer.csproj" />
+    <Project Path="Behavioral/Observer/Observer.Tests/Observer.Tests.csproj" />
     <Project Path="Behavioral/State/State/State.csproj" />
     <Project Path="Behavioral/State/State.Tests/State.Tests.csproj" />
     <Project Path="Behavioral/Strategy/Strategy/Strategy.csproj" />

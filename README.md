@@ -2,7 +2,7 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-14%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-15%2F23-blue)
 ![.NET Tests](https://github.com/Melvinots/csharp-design-patterns/actions/workflows/dotnet-tests.yml/badge.svg)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
@@ -35,7 +35,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 14 / 23
+**Completed:** 15 / 23
 
 ## Patterns
 
@@ -77,7 +77,7 @@ Patterns for communication and responsibility between objects.
 | Iterator | Traverse a collection without exposing its internals | ⬜ |
 | Mediator | Centralize complex communication between objects | ⬜ |
 | Memento | Capture and restore an object's state | ⬜ |
-| Observer | Notify dependents automatically when state changes | ⬜ |
+| [Observer](Behavioral/Observer/README.md) | Notify dependents automatically when state changes | ✅ |
 | [State](Behavioral/State/README.md) | Change an object's behavior when its state changes | ✅ |
 | [Strategy](Behavioral/Strategy/README.md) | Swap interchangeable algorithms at runtime | ✅ |
 | Template Method | Define an algorithm's skeleton and let subclasses fill in steps | ⬜ |
@@ -172,6 +172,10 @@ CSharp-Design-Patterns/
 │       ├── Flyweight.Tests/        # xUnit tests
 │       └── README.md
 ├── Behavioral/
+│   ├── Observer/
+│   │   ├── Observer/               # console app
+│   │   ├── Observer.Tests/         # xUnit tests
+│   │   └── README.md
 │   ├── State/
 │   │   ├── State/                  # console app
 │   │   ├── State.Tests/            # xUnit tests
