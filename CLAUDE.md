@@ -42,7 +42,7 @@ External systems (payment gateways, SMS, carriers) are simulated in code; no dem
 
 ## Implementing a pattern
 
-`Structural/Bridge` is the most recent complete example. The commits that add a pattern touch all of these:
+`Structural/Bridge` is a good complete example. The commits that add a pattern touch all of these:
 
 1. Move the placeholder into the nested layout and add the `Shared` project reference (`../../../Shared/Shared.csproj`).
 2. Add the test project.

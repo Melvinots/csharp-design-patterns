@@ -13,7 +13,8 @@
     <Project Path="Behavioral/Visitor/Visitor.csproj" />
   </Folder>
   <Folder Name="/Creational/">
-    <Project Path="Creational/AbstractFactory/AbstractFactory.csproj" />
+    <Project Path="Creational/AbstractFactory/AbstractFactory/AbstractFactory.csproj" />
+    <Project Path="Creational/AbstractFactory/AbstractFactory.Tests/AbstractFactory.Tests.csproj" />
     <Project Path="Creational/Builder/Builder.Tests/Builder.Tests.csproj" />
     <Project Path="Creational/Builder/Builder/Builder.csproj" />
     <Project Path="Creational/FactoryMethod/FactoryMethod.Tests/FactoryMethod.Tests.csproj" />
