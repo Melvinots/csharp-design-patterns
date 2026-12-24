@@ -2,7 +2,7 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-21%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-22%2F23-blue)
 ![.NET Tests](https://github.com/Melvinots/csharp-design-patterns/actions/workflows/dotnet-tests.yml/badge.svg)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
@@ -35,7 +35,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 21 / 23
+**Completed:** 22 / 23
 
 ## Patterns
 
@@ -81,7 +81,7 @@ Patterns for communication and responsibility between objects.
 | [State](Behavioral/State/README.md) | Change an object's behavior when its state changes | ✅ |
 | [Strategy](Behavioral/Strategy/README.md) | Swap interchangeable algorithms at runtime | ✅ |
 | [Template Method](Behavioral/TemplateMethod/README.md) | Define an algorithm's skeleton and let subclasses fill in steps | ✅ |
-| Visitor | Add operations to object structures without modifying them | ⬜ |
+| [Visitor](Behavioral/Visitor/README.md) | Add operations to object structures without modifying them | ✅ |
 
 ## Getting Started
 
@@ -204,9 +204,13 @@ CSharp-Design-Patterns/
 │   │   ├── Strategy/               # console app
 │   │   ├── Strategy.Tests/         # xUnit tests
 │   │   └── README.md
-│   └── TemplateMethod/
-│       ├── TemplateMethod/         # console app
-│       ├── TemplateMethod.Tests/   # xUnit tests
+│   ├── TemplateMethod/
+│   │   ├── TemplateMethod/         # console app
+│   │   ├── TemplateMethod.Tests/   # xUnit tests
+│   │   └── README.md
+│   └── Visitor/
+│       ├── Visitor/                # console app
+│       ├── Visitor.Tests/          # xUnit tests
 │       └── README.md
 ├── Shared/                         # shared console helpers
 └── CSharp-Design-Patterns.slnx
