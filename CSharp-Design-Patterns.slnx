@@ -14,7 +14,8 @@
     <Project Path="Behavioral/State/State.Tests/State.Tests.csproj" />
     <Project Path="Behavioral/Strategy/Strategy/Strategy.csproj" />
     <Project Path="Behavioral/Strategy/Strategy.Tests/Strategy.Tests.csproj" />
-    <Project Path="Behavioral/TemplateMethod/TemplateMethod.csproj" />
+    <Project Path="Behavioral/TemplateMethod/TemplateMethod/TemplateMethod.csproj" />
+    <Project Path="Behavioral/TemplateMethod/TemplateMethod.Tests/TemplateMethod.Tests.csproj" />
     <Project Path="Behavioral/Visitor/Visitor.csproj" />
   </Folder>
   <Folder Name="/Creational/">
