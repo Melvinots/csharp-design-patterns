@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/Behavioral/">
-    <Project Path="Behavioral/ChainOfResponsibility/ChainOfResponsibility.csproj" />
+    <Project Path="Behavioral/ChainOfResponsibility/ChainOfResponsibility/ChainOfResponsibility.csproj" />
+    <Project Path="Behavioral/ChainOfResponsibility/ChainOfResponsibility.Tests/ChainOfResponsibility.Tests.csproj" />
     <Project Path="Behavioral/Command/Command/Command.csproj" />
     <Project Path="Behavioral/Command/Command.Tests/Command.Tests.csproj" />
     <Project Path="Behavioral/Interpreter/Interpreter.csproj" />

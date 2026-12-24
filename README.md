@@ -2,7 +2,7 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-18%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-19%2F23-blue)
 ![.NET Tests](https://github.com/Melvinots/csharp-design-patterns/actions/workflows/dotnet-tests.yml/badge.svg)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
@@ -35,7 +35,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 18 / 23
+**Completed:** 19 / 23
 
 ## Patterns
 
@@ -71,7 +71,7 @@ Patterns for communication and responsibility between objects.
 
 | Pattern | Summary | Status |
 |---|---|---|
-| Chain of Responsibility | Pass a request along a chain of handlers | ⬜ |
+| [Chain of Responsibility](Behavioral/ChainOfResponsibility/README.md) | Pass a request along a chain of handlers | ✅ |
 | [Command](Behavioral/Command/README.md) | Encapsulate a request as an object | ✅ |
 | Interpreter | Define a grammar and interpret sentences in it | ⬜ |
 | Iterator | Traverse a collection without exposing its internals | ⬜ |
@@ -172,6 +172,10 @@ CSharp-Design-Patterns/
 │       ├── Flyweight.Tests/        # xUnit tests
 │       └── README.md
 ├── Behavioral/
+│   ├── ChainOfResponsibility/
+│   │   ├── ChainOfResponsibility/        # console app
+│   │   ├── ChainOfResponsibility.Tests/  # xUnit tests
+│   │   └── README.md
 │   ├── Command/
 │   │   ├── Command/                # console app
 │   │   ├── Command.Tests/          # xUnit tests
