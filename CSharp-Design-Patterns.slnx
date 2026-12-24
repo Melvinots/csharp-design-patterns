@@ -5,7 +5,8 @@
     <Project Path="Behavioral/Command/Command/Command.csproj" />
     <Project Path="Behavioral/Command/Command.Tests/Command.Tests.csproj" />
     <Project Path="Behavioral/Interpreter/Interpreter.csproj" />
-    <Project Path="Behavioral/Iterator/Iterator.csproj" />
+    <Project Path="Behavioral/Iterator/Iterator/Iterator.csproj" />
+    <Project Path="Behavioral/Iterator/Iterator.Tests/Iterator.Tests.csproj" />
     <Project Path="Behavioral/Mediator/Mediator/Mediator.csproj" />
     <Project Path="Behavioral/Mediator/Mediator.Tests/Mediator.Tests.csproj" />
     <Project Path="Behavioral/Memento/Memento/Memento.csproj" />
