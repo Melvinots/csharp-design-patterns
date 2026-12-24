@@ -50,3 +50,5 @@ catch (ShippingRateProviderException ex)
 {
     DemoConsole.Info("Carrier problem", $"{ex.Message}");
 }
+
+DemoConsole.WaitForExit();

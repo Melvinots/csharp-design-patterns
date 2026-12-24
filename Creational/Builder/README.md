@@ -126,6 +126,31 @@ dotnet run --project Creational/Builder/Builder
 dotnet test Creational/Builder/Builder.Tests
 ```
 
+The demo waits for **Enter** at the end. It builds one email with every kind of part and prints it. Expected output:
+
+<details>
+<summary>Expected output (click to expand)</summary>
+
+```text
+╔════════════════════════════════════════════════════╗
+║  Builder Pattern: Email Message Construction Demo  ║
+╚════════════════════════════════════════════════════╝
+
+▶ Building email...
+────────────────────────────────────────
+  To              : customer@example.com, another@example.com
+  Cc              : manager@example.com
+  Bcc             : boss@example.com
+  Subject         : Order Confirmation
+  Text Body       : Your order has been confirmed.
+  Html Body       : <p>Your order has been <strong>confirmed</strong>.</p>
+  Attachments     : invoice.pdf
+
+Press Enter to exit...
+```
+
+</details>
+
 ## 5. How It Works
 
 ```mermaid
@@ -146,6 +171,8 @@ classDiagram
     }
     class EmailMessage {
         +To IReadOnlyList~string~
+        +Cc IReadOnlyList~string~
+        +Bcc IReadOnlyList~string~
         +Subject string
         +TextBody string
         +HtmlBody string

@@ -91,7 +91,7 @@ public IShippingRateProvider Create(Carrier carrier)
 
 ```csharp
 var rate = await checkout.CalculateShippingAsync(Carrier.Swift, "1000", "4000", 2.5);
-// ShippingRate { Amount = 112.50, Currency = "PHP" }
+// ShippingRate { Amount = 112.5, Currency = PHP }
 ```
 
 ### Project Structure
@@ -122,13 +122,27 @@ dotnet run --project Structural/Adapter/Adapter
 dotnet test Structural/Adapter/Adapter.Tests
 ```
 
-Expected output:
+The demo waits for **Enter** at the end. It asks both carriers for the same parcel, and then sends an invalid weight. Expected output:
+
+<details>
+<summary>Expected output (click to expand)</summary>
 
 ```text
-Legacy  2.5 kg, 1000 -> 4000: 125.00 PHP
-Swift   2.5 kg, 1000 -> 4000: 112.50 PHP
-Rejected before reaching any carrier: weightKg
+╔═══════════════════════════════════════════════════╗
+║  Adapter Pattern: Shipping Rate Integration Demo  ║
+╚═══════════════════════════════════════════════════╝
+
+▶ Calculating shipping rates...
+────────────────────────────────────────
+  Legacy          : 2.5 kg, 1000 -> 4000: 125.00 PHP
+  Swift           : 2.5 kg, 1000 -> 4000: 112.50 PHP
+  Swift           : 0 kg, 1000 -> 4000
+  Rejected before reaching any carrier: weightKg
+
+Press Enter to exit...
 ```
+
+</details>
 
 ## 5. How It Works
 

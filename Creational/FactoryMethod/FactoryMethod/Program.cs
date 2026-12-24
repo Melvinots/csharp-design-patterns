@@ -10,7 +10,7 @@ using Microsoft.Extensions.Options;
 // Microsoft.Extensions.Options.DataAnnotations
 
 // Secrets: appsettings.json holds empty values only.
-//   Local:      dotnet user-secrets set "StripeClient:ApiKey" "<key>"   (loaded when DOTNET_ENVIRONMENT=Development)
+//   Local:      dotnet user-secrets set "StripeClient:ApiKey" "<key>"   (always loaded here, and they win over environment variables)
 //   Production: environment variables, e.g. StripeClient__ApiKey
 
 var builder = Host.CreateApplicationBuilder(args);

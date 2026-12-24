@@ -141,24 +141,72 @@ dotnet run --project Structural/Facade/Facade
 dotnet test Structural/Facade/Facade.Tests
 ```
 
-The demo cancels five orders. Abbreviated output:
+The demo waits for **Enter** at the end. It makes five cancellation requests, two of them for the same order. The `info:` lines come from the console logger, which writes in the background, so they can appear in a slightly different place. Expected output:
+
+<details>
+<summary>Expected output (click to expand)</summary>
 
 ```text
---- Order #1: Paid order with a shipment that has not left ---
+╔═══════════════════════════════════════════╗
+║  Facade Pattern: Order Cancellation Demo  ║
+╚═══════════════════════════════════════════╝
+
+▶ Order #1: Paid order with a shipment that has not left
+────────────────────────────────────────
+[Repository] Retrieving order #1
 [Shipping] Cancelling shipment TRACK-001...
+[Shipping] Shipment cancelled.
+[Payment] Processing refund for CHARGE-001...
 [Payment] Refund successful.
 [Repository] Order #1 saved.
-[Inventory] Restocked 1x LAPTOP-001 ...
-[OK]   Success
---- Order #1: The same order again (cancelling twice is safe) ---
-[FAIL] AlreadyCancelled
---- Order #2: Pending order: no charge and no shipment ---
-[OK]   Success
---- Order #3: Order that has already shipped ---
-[FAIL] NotCancellable
---- Order #99: Order that does not exist ---
-[FAIL] NotFound
+info: Facade.Services.CancellationService[0]
+      Order 1 cancelled.
+[Inventory] Restocking items...
+[Inventory] Restocked 1x LAPTOP-001
+[Inventory] Restocked 2x MOUSE-001
+[Loyalty] Revoked 100 points from CUST-001.
+[Notification] To: CUST-001
+[Notification] Message: Your order #1 has been cancelled. Reason: Customer requested cancellation
+
+  ✔  Success
+
+▶ Order #1: The same order again (cancelling twice is safe)
+────────────────────────────────────────
+[Repository] Retrieving order #1
+
+  ✘  AlreadyCancelled
+
+▶ Order #2: Pending order: no charge and no shipment
+────────────────────────────────────────
+[Repository] Retrieving order #2
+[Repository] Order #2 saved.
+[Inventory] Restocking items...
+[Inventory] Restocked 1x KEYBOARD-001
+[Loyalty] Revoked 0 points from CUST-002.
+[Notification] To: CUST-002
+[Notification] Message: Your order #2 has been cancelled. Reason: Customer requested cancellation
+
+info: Facade.Services.CancellationService[0]
+      Order 2 cancelled.
+  ✔  Success
+
+▶ Order #3: Order that has already shipped
+────────────────────────────────────────
+[Repository] Retrieving order #3
+
+  ✘  NotCancellable
+
+▶ Order #99: Order that does not exist
+────────────────────────────────────────
+[Repository] Retrieving order #99
+
+  ✘  NotFound
+
+
+Press Enter to exit...
 ```
+
+</details>
 
 ## 5. How It Works
 

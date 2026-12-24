@@ -16,12 +16,12 @@ var message = new EmailMessageBuilder()
     .AddAttachment(new EmailAttachment("invoice.pdf", 2_000_000))
     .Build();
 
-DemoConsole.Info($"To: ", string.Join(", ", message.To));
-DemoConsole.Info($"Cc: ", string.Join(", ", message.Cc));
-DemoConsole.Info($"Bcc: ", string.Join(", ", message.Bcc));
-DemoConsole.Info($"Subject: ", message.Subject);
-DemoConsole.Info($"Text Body: ", message.TextBody);
-DemoConsole.Info($"Html Body: ", message.HtmlBody);
-DemoConsole.Info($"Attachments: ", string.Join(", ", message.Attachments.Select(a => a.FileName)));
+DemoConsole.Info("To", string.Join(", ", message.To));
+DemoConsole.Info("Cc", string.Join(", ", message.Cc));
+DemoConsole.Info("Bcc", string.Join(", ", message.Bcc));
+DemoConsole.Info("Subject", message.Subject);
+DemoConsole.Info("Text Body", message.TextBody);
+DemoConsole.Info("Html Body", message.HtmlBody);
+DemoConsole.Info("Attachments", string.Join(", ", message.Attachments.Select(a => a.FileName)));
 
 DemoConsole.WaitForExit();

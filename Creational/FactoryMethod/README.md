@@ -49,24 +49,39 @@ public interface IPaymentFactory
     IPayment Create(PaymentMethod method);
 }
 
-public class PaymentFactory(IEnumerable<IPayment> payments) : IPaymentFactory
+public class PaymentFactory : IPaymentFactory
 {
-    public IPayment Create(PaymentMethod method) =>
-        payments.FirstOrDefault(p => p.Method == method)
+    private readonly IEnumerable<IPayment> _payments;
+
+    public PaymentFactory(IEnumerable<IPayment> payments)
+    {
+        _payments = payments;
+    }
+
+    public IPayment Create(PaymentMethod method)
+    {
+        return _payments.FirstOrDefault(payment => payment.Method == method)
             ?? throw new ArgumentException($"Unknown method: {method}");
+    }
 }
 ```
 
 **A concrete payment.** It translates the third-party response into your own `PaymentResult`:
 
 ```csharp
-public class CardPayment(StripeClient stripe) : IPayment
+public class CardPayment : IPayment
 {
-    public PaymentMethod Method => PaymentMethod.Card;
+    public PaymentMethod Method { get; } = PaymentMethod.Card;
+    private readonly StripeClient _stripeClient;
+
+    public CardPayment(StripeClient client)
+    {
+        _stripeClient = client;
+    }
 
     public async Task<PaymentResult> PayAsync(Order order, CancellationToken ct = default)
     {
-        var response = await stripe.ChargeAsync(order.CardToken, order.Total, ct);
+        var response = await _stripeClient.ChargeAsync(order.CardToken, order.Total, ct);
         return new PaymentResult(response.IsSuccess, response.Status, response.ErrorMessage);
     }
 }
@@ -104,39 +119,45 @@ builder.Services.AddTransient<IPayment, CashOnDeliveryPayment>();
 
 ```text
 FactoryMethod/
-├── Enums/          PaymentMethod, OrderStatus, PaymentProviderStatus
-├── Factory/        IPaymentFactory, PaymentFactory
-├── Integrations/
-│   ├── GCash/      GCashGateway, GCashGatewayResponse
-│   └── Stripe/     StripeClient, StripeClientResponse
-├── Interfaces/     IPayment
-├── Models/         Order
-├── Options/        StripeClientOptions, GCashGatewayOptions
-├── Payments/       CardPayment, GCashPayment, CashOnDeliveryPayment, PaymentResult
-├── Services/       CheckoutService
-├── GlobalUsings.cs
-└── Program.cs
-
-FactoryMethod.Tests/
-├── PaymentFactoryTests.cs
-└── CheckoutServiceTests.cs
+├── FactoryMethod/                     # console app
+│   ├── Enums/          PaymentMethod, OrderStatus, PaymentProviderStatus
+│   ├── Factory/        IPaymentFactory, PaymentFactory
+│   ├── Integrations/
+│   │   ├── GCash/      GCashGateway, GCashGatewayResponse (SIMULATED)
+│   │   └── Stripe/     StripeClient, StripeClientResponse (SIMULATED)
+│   ├── Interfaces/     IPayment
+│   ├── Models/         Order
+│   ├── Options/        StripeClientOptions, GCashGatewayOptions
+│   ├── Payments/       CardPayment, GCashPayment, CashOnDeliveryPayment, PaymentResult
+│   ├── Services/       CheckoutService
+│   ├── appsettings.json
+│   ├── GlobalUsings.cs
+│   └── Program.cs
+├── FactoryMethod.Tests/               # xUnit + Moq tests
+│   ├── PaymentFactoryTests.cs
+│   └── CheckoutServiceTests.cs
+└── README.md
 ```
 
 The demo console output helper (`DemoConsole`) comes from a separate `Shared` project, referenced by `FactoryMethod.csproj`.
 
 ### Configuration
 
-Gateway credentials use the Options pattern with validation on startup, so a missing value stops the app immediately. `appsettings.json` holds empty values only. Never commit real keys.
+Gateway credentials use the Options pattern with validation on startup, so a missing value stops the app immediately. `appsettings.json` holds empty values only, so **the demo does not start until you set all three values once**. Both gateways are simulated and never check them, so any text works. Never commit real keys.
 
 ```bash
-# Local development (user-secrets)
-dotnet user-secrets set "StripeClient:ApiKey" "<key>"
-dotnet user-secrets set "GCashGateway:MerchantId" "<id>"
-dotnet user-secrets set "GCashGateway:MerchantSecret" "<secret>"
+# Local development (user secrets), from the repository root
+dotnet user-secrets set "StripeClient:ApiKey" "demo" --project Creational/FactoryMethod/FactoryMethod
+dotnet user-secrets set "GCashGateway:MerchantId" "demo" --project Creational/FactoryMethod/FactoryMethod
+dotnet user-secrets set "GCashGateway:MerchantSecret" "demo" --project Creational/FactoryMethod/FactoryMethod
 
-# Production: environment variables
+# Or environment variables, as in production
 export StripeClient__ApiKey="<key>"
+export GCashGateway__MerchantId="<id>"
+export GCashGateway__MerchantSecret="<secret>"
 ```
+
+If both are set, the user secrets win.
 
 ### Running
 
@@ -144,6 +165,60 @@ export StripeClient__ApiKey="<key>"
 dotnet run --project Creational/FactoryMethod/FactoryMethod
 dotnet test Creational/FactoryMethod/FactoryMethod.Tests
 ```
+
+The demo waits for **Enter** at the end. It pays one order with each method; the simulated gateways take about a second each. The `info:` lines come from the .NET host and can appear in a slightly different place. Expected output:
+
+<details>
+<summary>Expected output (click to expand)</summary>
+
+```text
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <current folder>
+
+╔═══════════════════════════════════════════════════╗
+║  Factory Method Pattern: Payment Processing Demo  ║
+╚═══════════════════════════════════════════════════╝
+
+▶ Paying with Card
+────────────────────────────────────────
+  Status before   : Pending
+  ⚙  Charging 100.00 to card token: tok*****123
+  ✔  Payment succeeded
+  Status after    : Paid
+
+▶ Paying with GCash
+────────────────────────────────────────
+  Status before   : Pending
+  ⚙  Creating GCash payment of 100.00 for mobile number: 123*****890
+  ✔  Payment succeeded
+  Status after    : Paid
+
+▶ Paying with CashOnDelivery
+────────────────────────────────────────
+  Status before   : Pending
+  ⚙  Processing cash payment for order with total: 100.00
+  ✔  Payment succeeded
+  Status after    : PendingPayment
+
+▶ Summary
+────────────────────────────────────────
+  Method          Success  Order Status
+  -----------------------------------------
+  Card            Yes      Paid
+  GCash           Yes      Paid
+  CashOnDelivery  Yes      PendingPayment
+
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+Press Enter to exit...
+```
+
+</details>
 
 ## 5. How It Works
 
