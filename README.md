@@ -2,7 +2,7 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-latest-239120?logo=csharp)
-![Progress](https://img.shields.io/badge/patterns-11%2F23-blue)
+![Progress](https://img.shields.io/badge/patterns-12%2F23-blue)
 ![.NET Tests](https://github.com/Melvinots/csharp-design-patterns/actions/workflows/dotnet-tests.yml/badge.svg)
 
 A practical learning repository exploring the **23 Gang of Four (GoF) design patterns** using C# and .NET.
@@ -35,7 +35,7 @@ Each pattern includes a plain-language explanation, a real-world scenario, a run
 | 🔄 | In progress |
 | ✅ | Complete |
 
-**Completed:** 11 / 23
+**Completed:** 12 / 23
 
 ## Patterns
 
@@ -48,7 +48,7 @@ Patterns for flexible and reusable object creation.
 | [Factory Method](Creational/FactoryMethod/README.md) | Let subclasses decide which object to instantiate | ✅ |
 | [Abstract Factory](Creational/AbstractFactory/README.md) | Create families of related objects without specifying concrete classes | ✅ |
 | [Builder](Creational/Builder/README.md) | Construct complex objects step by step | ✅ |
-| Prototype | Create new objects by cloning existing ones | ⬜ |
+| [Prototype](Creational/Prototype/README.md) | Create new objects by cloning existing ones | ✅ |
 | [Singleton](Creational/Singleton/README.md) | Ensure a class has only one instance and provide a shared access point | ✅ |
 
 ### Structural
@@ -133,6 +133,10 @@ CSharp-Design-Patterns/
 │   ├── Builder/
 │   │   ├── Builder/                # console app
 │   │   ├── Builder.Tests/          # xUnit tests
+│   │   └── README.md
+│   ├── Prototype/
+│   │   ├── Prototype/              # console app
+│   │   ├── Prototype.Tests/        # xUnit tests
 │   │   └── README.md
 │   └── Singleton/
 │       ├── Singleton/              # console app

@@ -19,7 +19,8 @@
     <Project Path="Creational/Builder/Builder/Builder.csproj" />
     <Project Path="Creational/FactoryMethod/FactoryMethod.Tests/FactoryMethod.Tests.csproj" />
     <Project Path="Creational/FactoryMethod/FactoryMethod/FactoryMethod.csproj" />
-    <Project Path="Creational/Prototype/Prototype.csproj" />
+    <Project Path="Creational/Prototype/Prototype/Prototype.csproj" />
+    <Project Path="Creational/Prototype/Prototype.Tests/Prototype.Tests.csproj" />
     <Project Path="Creational/Singleton/Singleton.Tests/Singleton.Tests.csproj" />
     <Project Path="Creational/Singleton/Singleton/Singleton.csproj" />
   </Folder>
