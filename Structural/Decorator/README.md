@@ -141,19 +141,46 @@ dotnet run --project Structural/Decorator/Decorator
 dotnet test Structural/Decorator/Decorator.Tests
 ```
 
-The simulated SMS provider fails its first attempt, so the demo prints (log lines from the console logger appear between these):
+The demo waits for **Enter** at the end. The simulated SMS provider fails its first attempt, so the first notification is retried. Both duplicates are skipped, also the one from another consumer, because everyone shares the same notifier.
+
+Times and durations vary. The console logger writes in the background, so the position of the `info:` lines differs between runs. An `info:` line can appear later than the work it describes (as in the last section below), or even under the next heading. Expected output:
+
+<details>
+<summary>Expected output (click to expand)</summary>
 
 ```text
---- First notification (the provider fails once, then succeeds) ---
+╔════════════════════════════════════════════════════╗
+║  Decorator Pattern: Notification Enhancement Demo  ║
+╚════════════════════════════════════════════════════╝
+
+▶ First notification (the provider fails once, then succeeds)
+────────────────────────────────────────
+<time> info: Decorator.Decorators.LoggingNotifier[0] Sending notification for Order 1001
 SMS provider attempt: 1
 SMS provider attempt: 2
 SMS sent to +639171234567: Your order has been confirmed!
---- Duplicate notification ---
---- Duplicate requested by a different consumer ---
---- Different notification ---
+<time> info: Decorator.Decorators.LoggingNotifier[0] Notification succeeded for Order 1001. Duration: <duration> ms
+▶ Duplicate notification
+────────────────────────────────────────
+<time> info: Decorator.Decorators.LoggingNotifier[0] Sending notification for Order 1001
+<time> info: Decorator.Decorators.DeduplicatingNotifier[0] Duplicate notification skipped for Order 1001
+<time> info: Decorator.Decorators.LoggingNotifier[0] Notification succeeded for Order 1001. Duration: <duration> ms
+▶ Duplicate requested by a different consumer
+────────────────────────────────────────
+<time> info: Decorator.Decorators.LoggingNotifier[0] Sending notification for Order 1001
+<time> info: Decorator.Decorators.DeduplicatingNotifier[0] Duplicate notification skipped for Order 1001
+<time> info: Decorator.Decorators.LoggingNotifier[0] Notification succeeded for Order 1001. Duration: <duration> ms
+▶ Different notification
+────────────────────────────────────────
 SMS provider attempt: 3
 SMS sent to +639171234567: Your order is ready for shipping!
+<time> info: Decorator.Decorators.LoggingNotifier[0] Sending notification for Order 1001
+<time> info: Decorator.Decorators.LoggingNotifier[0] Notification succeeded for Order 1001. Duration: <duration> ms
+
+Press Enter to exit...
 ```
+
+</details>
 
 ## 5. How It Works
 
