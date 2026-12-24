@@ -246,7 +246,7 @@ C# · .NET · Object-Oriented Programming · SOLID Principles · Dependency Inje
 
 ## License
 
-This project is licensed under the [MIT License](https://opensource.org/license/mit).
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
