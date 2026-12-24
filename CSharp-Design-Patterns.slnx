@@ -8,7 +8,8 @@
     <Project Path="Behavioral/Memento/Memento.csproj" />
     <Project Path="Behavioral/Observer/Observer.csproj" />
     <Project Path="Behavioral/State/State.csproj" />
-    <Project Path="Behavioral/Strategy/Strategy.csproj" />
+    <Project Path="Behavioral/Strategy/Strategy/Strategy.csproj" />
+    <Project Path="Behavioral/Strategy/Strategy.Tests/Strategy.Tests.csproj" />
     <Project Path="Behavioral/TemplateMethod/TemplateMethod.csproj" />
     <Project Path="Behavioral/Visitor/Visitor.csproj" />
   </Folder>
